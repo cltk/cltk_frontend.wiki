@@ -1,6 +1,7 @@
 A work-in-progress diagram of the web application software architecture diagram for the CLTK frontend (Meteor/Node.js) and API (Flask/Python) applications:
 
 ![](https://cloud.githubusercontent.com/assets/2633382/13868891/0b448f12-eca4-11e5-9cf7-2864c8a23dd8.png)
+[Original Link](https://creately.com/diagram/ilx7cvxj1/RTsbzuZFryiNteuy8LQTzLxEqdM%3D)
 
 Note: this diagram currently omits the NGINX server proxying requests to both applications.
 
