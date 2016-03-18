@@ -1,1 +1,2 @@
-Welcome to the cltk_frontend wiki!
+
+See sidebar for pages.
